@@ -1,6 +1,6 @@
 cask "agentwatcher" do
-  version "1.0.9"
-  sha256 "2b8e082bb0b573b74d5b1a85f53dc017160c3eb8108b56700c334e669ebb4747"
+  version "1.0.10"
+  sha256 "859dc126fc0d3c4de442b0994f976d0d6ae349202d03a25f48fac10ffd927ea6"
 
   url "https://github.com/abdul10ahad/homebrew-tap/releases/download/v#{version}/AgentWatcher-#{version}.zip"
   name "AgentWatcher"
