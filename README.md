@@ -3,11 +3,11 @@
 A menu bar app that keeps your Mac awake while AI coding agents (Claude Code, Codex, Cursor,
 Gemini CLI) work, with the lid closed too, and lets it sleep again when they finish.
 
-Website and download: https://abdul10ahad.github.io/homebrew-tap/
+Website and download: https://abdul10ahad.github.io/homebrew-agentwatcher/
 
 ```sh
-brew trust --cask abdul10ahad/tap/agentwatcher
-brew install --cask abdul10ahad/tap/agentwatcher
+brew trust --cask abdul10ahad/agentwatcher/agentwatcher
+brew install --cask abdul10ahad/agentwatcher/agentwatcher
 ```
 
 Homebrew 7 loads casks from other people's taps only once you trust them, which the first line does

@@ -8,8 +8,8 @@
       <sparkle:version>10010</sparkle:version>
       <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/abdul10ahad/homebrew-tap/releases/tag/v1.0.10</link>
-      <enclosure url="https://github.com/abdul10ahad/homebrew-tap/releases/download/v1.0.10/AgentWatcher-1.0.10.zip" sparkle:edSignature="hHxzP+uWfR0smlilmdG+MqywOcTJHrTQ6/ak7tGilJdxsN8kbQnsXPv1bnVhupGmF1pNIEvyNMkkE2uEtLy2Cw==" length="5421817" type="application/octet-stream"/>
+      <link>https://github.com/abdul10ahad/homebrew-agentwatcher/releases/tag/v1.0.10</link>
+      <enclosure url="https://github.com/abdul10ahad/homebrew-agentwatcher/releases/download/v1.0.10/AgentWatcher-1.0.10.zip" sparkle:edSignature="hHxzP+uWfR0smlilmdG+MqywOcTJHrTQ6/ak7tGilJdxsN8kbQnsXPv1bnVhupGmF1pNIEvyNMkkE2uEtLy2Cw==" length="5421817" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>

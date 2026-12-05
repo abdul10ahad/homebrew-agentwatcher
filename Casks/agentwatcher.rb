@@ -2,10 +2,10 @@ cask "agentwatcher" do
   version "1.0.10"
   sha256 "859dc126fc0d3c4de442b0994f976d0d6ae349202d03a25f48fac10ffd927ea6"
 
-  url "https://github.com/abdul10ahad/homebrew-tap/releases/download/v#{version}/AgentWatcher-#{version}.zip"
+  url "https://github.com/abdul10ahad/homebrew-agentwatcher/releases/download/v#{version}/AgentWatcher-#{version}.zip"
   name "AgentWatcher"
   desc "Keeps the computer awake while AI coding agents work, lid closed too"
-  homepage "https://abdul10ahad.github.io/homebrew-tap/"
+  homepage "https://abdul10ahad.github.io/homebrew-agentwatcher/"
 
   livecheck do
     url :url
