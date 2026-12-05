@@ -1,7 +1,7 @@
 # AgentWatcher
 
 A menu bar app that keeps your Mac awake while AI coding agents (Claude Code, Codex, Cursor,
-Gemini CLI) work, with the lid closed too, and lets it sleep again when they finish.
+Gemini CLI, Grok) work, with the lid closed too, and lets it sleep again when they finish.
 
 Website and download: https://abdul10ahad.github.io/homebrew-agentwatcher/
 
